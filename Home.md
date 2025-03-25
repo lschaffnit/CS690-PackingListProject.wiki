@@ -28,16 +28,16 @@ Create a software that minimizes forgotten items when packing for a trip.
 
 ## Use Cases
 * UC1: Creation of a packing list
-  * FR1: Create a new list
-  * FR2: Enter information about the list such as location and date
-  * FR3: Add a new item to the list
-  * FR4: Save the list
+  * FR1: [Create a new list](https://github.com/lschaffnit/CS690-PackingListProject/issues/1)
+  * FR2: [Enter information about the list such as location and date](https://github.com/lschaffnit/CS690-PackingListProject/issues/2)
+  * FR3: [Add a new item to the list](https://github.com/lschaffnit/CS690-PackingListProject/issues/3)
+  * FR4: [Save the list](https://github.com/lschaffnit/CS690-PackingListProject/issues/4)
 * UC2: Check off items from a packing list
-  * FR5: Check off items from the list
-  * FR6: Delete unwanted items from the list
+  * FR5: [Check off items from the list](https://github.com/lschaffnit/CS690-PackingListProject/issues/5)
+  * FR6: [Delete unwanted items from the list](https://github.com/lschaffnit/CS690-PackingListProject/issues/6)
 * UC3: Reuse of packing lists from previous trips
-  * FR7: The system shall store the user's packing lists in a persistent way
-  * FR8: Open a previously created list to be edited and used
+  * FR7: [The system shall store the user's packing lists in a persistent way](https://github.com/lschaffnit/CS690-PackingListProject/issues/7)
+  * FR8: [Open a previously created list to be edited and used](https://github.com/lschaffnit/CS690-PackingListProject/issues/8)
 * NF1: The user interface shall be simple and easy to use
 
 # Constraints
