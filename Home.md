@@ -39,6 +39,7 @@ Create a software that minimizes forgotten items when packing for a trip.
   * FR7: [The system shall store the user's packing lists in a persistent way](https://github.com/lschaffnit/CS690-PackingListProject/issues/7)
   * FR8: [Open a previously created list to be edited and used](https://github.com/lschaffnit/CS690-PackingListProject/issues/8)
 * NF1: The user interface shall be simple and easy to use
+* NF2: The application will be available at all times to the user
 
 # Constraints
 Must use .NET version 8 and produce a console project as the user interface.
