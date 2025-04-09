@@ -1,2 +1,1 @@
-
-![PackingListDomainDiagram](https://github.com/user-attachments/assets/b06fbe25-a975-488e-98c8-41f11fcc2b4e)
+![PackingListDomainDiagram v2](https://github.com/user-attachments/assets/62d222eb-d8ad-4afe-9a74-81f627631bd1)
