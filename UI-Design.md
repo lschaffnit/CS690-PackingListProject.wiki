@@ -13,4 +13,5 @@
 * Check off items from opened list:
   * Choose item
   * Choose check off item or remove item
+     * checked off items are denoted with a ✅
   * Save data
