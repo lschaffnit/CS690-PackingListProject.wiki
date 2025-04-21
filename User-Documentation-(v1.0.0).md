@@ -10,8 +10,8 @@ NOTE: This version of the application only allows for the storage of ONE packing
 * Choose whether to create a new list or open a list. Note that a default list is provided to start.
 
   ![image](https://github.com/user-attachments/assets/9da4a823-2305-4c3e-ad24-7535585ac8f1)
-  * Choosing `New list` will allow you to create a new packing list. See Create a new list for more information.
-  * Choosing `Open list` will open the stored packing list and ask you if you want to check items off of the list. See Checking items off of a list for more information.
+  * Choosing `New list` will allow you to create a new packing list. See [Create a new list](https://github.com/lschaffnit/CS690-PackingListProject/wiki/User-Documentation-(v1.0.0)#create-a-new-list) for more information.
+  * Choosing `Open list` will open the stored packing list and ask you if you want to check items off of the list. See [Checking items off of a list](https://github.com/lschaffnit/CS690-PackingListProject/wiki/User-Documentation-(v1.0.0)#checking-items-off-of-a-list) for more information.
 
 ### Create a new list
 * Enter the location of the trip:
@@ -36,7 +36,7 @@ NOTE: This version of the application only allows for the storage of ONE packing
 * When you are done adding items to your packing list, you will be asked if you want to check items off of the list.
 
   ![image](https://github.com/user-attachments/assets/9cae000c-7d2e-4fa0-ba4d-4ea949132761)
-  * Choosing `Yes` will allow you to check items off of the list. See Checking items off of a list for more information.
+  * Choosing `Yes` will allow you to check items off of the list. See [Checking items off of a list](https://github.com/lschaffnit/CS690-PackingListProject/wiki/User-Documentation-(v1.0.0)#checking-items-off-of-a-list) for more information.
   * Choosing `No` will display the current version of your packing list and stop the program.
     
     ![image](https://github.com/user-attachments/assets/67f58a0e-b919-48ad-ba7e-e435001a5cc5)
