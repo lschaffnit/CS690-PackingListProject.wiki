@@ -7,7 +7,7 @@ This document is to show how to run and use the application.
 NOTE: This version of the application only allows for the storage of ONE packing list! Future versions will allow storing multiple packing lists. 
 
 
-1.  Choose whether to create a new list or open a list. Note that a default list is provided to start.\
+Choose whether to create a new list or open a list. Note that a default list is provided to start.\
   ![image](https://github.com/user-attachments/assets/9da4a823-2305-4c3e-ad24-7535585ac8f1)
   * Choosing `New list` will allow you to create a new packing list. See [Create a new list](https://github.com/lschaffnit/CS690-PackingListProject/wiki/User-Documentation-(v1.0.0)#create-a-new-list) for more information.
   * Choosing `Open list` will open the stored packing list and ask you if you want to check items off of the list. See [Checking items off of a list](https://github.com/lschaffnit/CS690-PackingListProject/wiki/User-Documentation-(v1.0.0)#checking-items-off-of-a-list) for more information.
