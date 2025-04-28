@@ -12,7 +12,7 @@ Choose whether to create a new list or open a list. Note that a default list is 
   * Choosing `Open list` will open the stored packing list and ask you if you want to check items off of the list, edit the list, or it you are done with the list.\
    ![image](https://github.com/user-attachments/assets/f1229c72-0d1d-45fa-b4d1-8ad2ca6d036c)
   * See [Checking items off of a list](https://github.com/lschaffnit/CS690-PackingListProject/wiki/User-Documentation-(v1.0.0)#checking-items-off-of-a-list) for more information.
-  * See Editing a list for more information.
+  * See [Editing a list](https://github.com/lschaffnit/CS690-PackingListProject/wiki/User-Documentation-(v3.0.0)#editing-a-list) for more information.
 
 ### Create a new list
 1.  Enter the location of the trip:\
