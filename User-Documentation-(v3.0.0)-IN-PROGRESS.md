@@ -52,7 +52,7 @@ Choose whether to create a new list or open a list. Note that a default list is 
 
 ### Editing a list
 ![image](https://github.com/user-attachments/assets/7f80639e-ad57-4b5e-8882-764c8ac522d5)\
-Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`.\
+Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`.
 
 **Adding an item**\
 ![image](https://github.com/user-attachments/assets/074929a4-4b7f-4067-bd19-73f683c04bfa) 
@@ -60,10 +60,16 @@ Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`
   ![image](https://github.com/user-attachments/assets/0f0850d1-07ce-4cfd-aea8-59cbd2468f06)
 2. Enter the quantity needed for this item:\
   ![image](https://github.com/user-attachments/assets/8bd51a1d-76c7-48c6-a7bf-7e884eabe37e)
-3. Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`.\
+3. Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`.
 
 **Editing an item**\
 ![image](https://github.com/user-attachments/assets/3fcb5edb-9e0c-4962-a44f-c58983b2e9cc)
+1. Select the item to edit.\
+   ![image](https://github.com/user-attachments/assets/4f7042a8-2d86-4868-b06d-c49740563e1c)
+2. Select `Yes` to edit the item or `No` to go back to the editing menu.\
+   ![image](https://github.com/user-attachments/assets/9be820a0-25bb-4426-9697-1ef029110c4c)
+3. Select `Item name` to edit the item's name, `Item quantity` to edit the item's quantity, or `Done editing item` to go back to the editing menu.\
+   ![image](https://github.com/user-attachments/assets/32fb0d7c-5a2e-41b5-a494-8eadebb004da)
 
 **Removing an item**\
 ![image](https://github.com/user-attachments/assets/4d60ac0a-5cbd-4765-887b-26a3082d6ef3)
@@ -71,7 +77,7 @@ Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`
    ![image](https://github.com/user-attachments/assets/a748e229-4ea8-4975-8e41-19549d7a9d05)
 2. Confirm whether or not to remove the item.\
    ![image](https://github.com/user-attachments/assets/e6b5ffe0-6ad2-41d7-a4bc-ed5bac628731)
-3. Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`.\
+3. Choose whether to `Add item`, `Edit item`, `Remove item`, or `Done editing list`.
 
 
 
